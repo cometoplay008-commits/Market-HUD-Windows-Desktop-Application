@@ -1,150 +1,207 @@
-# Market HUD
-👉 Buy the full version here:  
+Black Swan Radar
+
+Desktop Macro Risk Radar for Professionals
+
+Continuous macro awareness — without interrupting your workflow.
+
+👉 Buy the full version
 https://cometoplay8.gumroad.com/l/uxocz
 
-## Windows Desktop Market Visualization Utility
+What is Black Swan Radar?
 
-Professional market visibility — designed for structured work environments.
+Black Swan Radar is a Windows desktop macro monitoring utility designed for professionals who need passive awareness of systemic market conditions.
 
----
+Instead of switching between charts, terminals, and news feeds, Black Swan Radar keeps critical macro indicators quietly visible within your workspace.
 
-## Overview
+It functions as a macro situational awareness layer.
 
-Market HUD is a Windows desktop application built to provide continuous, structured visibility of selected macro and cross-asset indicators.
+Not a trading system.
+Not a signal generator.
+Not a prediction engine.
 
-It is designed for professionals who require passive awareness of financial conditions without workflow interruption.
+Just structured market visibility.
 
-This software does **not** provide investment advice, signals, or trading automation.
+Why This Tool Exists
 
-It is a visualization layer — not a decision engine.
+Most financial platforms compete for your attention.
 
----
+They rely on:
 
-## Why Market HUD Exists
+flashing alerts
 
-Modern trading platforms are built for engagement.
+signal notifications
 
-Market HUD is built for composure.
+rapid interaction
 
-Instead of demanding interaction, it allows selected indicators to remain quietly visible within your workspace — supporting structured observation and cognitive clarity.
+Black Swan Radar takes the opposite approach.
+
+It supports calm observation and cognitive clarity.
+
+Selected macro indicators remain quietly visible while you continue working.
 
 No alerts.
-No flashing signals.
+No noise.
 No behavioral influence.
 
-Only structured presence.
+Only awareness.
 
----
+What It Observes
 
-## What It Monitors
+Black Swan Radar focuses on macro regime indicators, including:
 
-Market HUD supports visibility of selected macro indicators, including but not limited to:
+Volatility Conditions
 
-* Volatility index (VIX) behavior
-* Long-term U.S. Treasury yields
-* Yield curve shifts
-* Currency strength trends
-* Cross-asset divergence conditions
-* Commodity dislocations
+VIX behavior
 
-These metrics are displayed for observation purposes only.
+cross-asset stress signals
 
-Market HUD does not interpret, predict, or recommend actions.
+Interest Rate Environment
 
----
+long-term U.S. Treasury yields
 
-## Core Features
+yield curve shifts
 
-### Always-On Desktop Integration
+Currency Strength
 
-* Remains visible without window switching
-* Designed for multi-monitor professional setups
+U.S. dollar trends
 
-### Stealth Mode
+macro liquidity conditions
 
-* Borderless display
-* Low-contrast blending for distraction-free work environments
+Cross-Asset Divergence
 
-### Cognitive Load Optimized Layout
+equity vs commodity signals
 
-* Minimal visual noise
-* Hierarchical information spacing
-* Neutral interface strategy
+macro dislocations
 
-### Lightweight Architecture
+Federal Reserve Data
 
-* Low CPU usage
-* Low memory footprint
-* Optimized for long-duration runtime
+selected indicators sourced from FRED
 
----
+macro liquidity monitoring
 
-## System Requirements
+policy environment context
 
-* Windows 10 / 11 (64-bit)
-* Stable internet connection for data retrieval
-* 8GB RAM recommended
+These indicators are displayed for observation only.
 
----
+Black Swan Radar does not interpret markets or generate trades.
 
-## Intended Use
+Key Features
+Always-On Desktop Visibility
 
-Market HUD is designed for:
+Market conditions remain visible without window switching.
 
-* Professionals monitoring macro environments
-* Investors maintaining passive risk awareness
-* Researchers observing cross-asset relationships
-* Knowledge workers operating in structured environments
+Designed for multi-monitor professional setups.
 
-It is not intended for:
+Stealth Mode
 
-* Automated trading
-* Signal-based strategies
-* Financial advisory use
-* Brokerage integration
+Borderless display that blends into the desktop environment.
 
----
+Perfect for low-distraction workspaces.
 
-## Important Notice
+Cognitive-Optimized Layout
 
-Market HUD is a visualization utility for informational display only.
+Minimal visual noise.
 
-It does not provide financial advice, recommendations, or trading signals.
+Structured spacing and neutral color strategy designed for long-duration monitoring.
 
-Displayed data may be delayed, incomplete, or inaccurate.
+Lightweight Runtime
 
-Users remain fully responsible for all financial decisions and risk management.
+Engineered for stability and efficiency.
 
-No profits are guaranteed.
+Low CPU usage
+Low memory footprint
 
----
+Designed to run continuously throughout the workday.
 
-## Commercial Version
+Macro Context Awareness
 
-Market HUD is distributed as a commercial Windows desktop application.
+Rather than focusing on single indicators, the radar structure allows users to observe relationships between:
 
-Purchase the full version here:
+volatility
 
-👉 [https://cometoplay8.gumroad.com](https://cometoplay8.gumroad.com)
+rates
 
-One-time purchase. No subscription.
+currencies
 
----
+commodities
 
-## License
+liquidity
 
-This repository provides documentation and product information only.
+This provides context awareness instead of signal generation.
 
-The Market HUD application is proprietary software.
+System Requirements
+
+Windows 10 / 11 (64-bit)
+
+Recommended:
+
+8GB RAM
+
+multi-monitor setup
+
+stable internet connection for data retrieval
+
+Intended Users
+
+Black Swan Radar is designed for:
+
+macro investors
+
+financial researchers
+
+analysts monitoring systemic risk
+
+professionals maintaining passive market awareness
+
+What This Software Is NOT
+
+Black Swan Radar is not:
+
+a trading system
+
+a signal generator
+
+a brokerage platform
+
+financial advisory software
+
+It does not execute trades or provide investment recommendations.
+
+Important Notice
+
+Black Swan Radar is an informational visualization tool.
+
+Market data may be delayed, incomplete, or inaccurate.
+
+Users remain fully responsible for all financial decisions.
+
+No financial outcomes are guaranteed.
+
+Commercial Version
+
+Black Swan Radar is distributed as a commercial Windows desktop application.
+
+👉 Purchase the full version
+https://cometoplay8.gumroad.com/l/uxocz
+
+One-time purchase.
+No subscription.
+
+License
+
+This repository contains documentation and product information only.
+
+The Black Swan Radar software itself is proprietary.
 
 All rights reserved.
 
----
+Contact
 
-## Contact
+Questions or feature requests:
 
-Feature requests or inquiries:
+📩 cometoplay007@gmail.com
 
-📩 [cometoplay007@gmail.com](mailto:cometoplay007@gmail.com)
+About
 
----
+Black Swan Radar
+Windows Desktop Macro Risk Awareness Tool
